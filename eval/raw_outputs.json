@@ -1,0 +1,1969 @@
+[
+  {
+    "id": "q1",
+    "query": "What were Apple's total net sales for the three months ended September 30, 2023?",
+    "type": "table",
+    "gold_doc": "apple_10k",
+    "gold_page": 1,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 1.0
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 0.7377866506576538
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 0.5995370149612427
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 42,
+          "score": 0.32538914680480957
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 41,
+          "score": 0.3189900517463684
+        }
+      ],
+      "answer": "$89,498 million",
+      "cited_pages": [
+        1
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 23.73367691040039
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 18.603431701660156
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 17.77981948852539
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 55,
+          "score": 14.324893951416016
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 22,
+          "score": 13.794591903686523
+        }
+      ],
+      "answer": "Apple's total net sales for the three months ended September 30, 2023, were $89,498 million.",
+      "cited_pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "q2",
+    "query": "What was Apple's iPhone net sales revenue for the twelve months ended September 30, 2023?",
+    "type": "table",
+    "gold_doc": "apple_10k",
+    "gold_page": 1,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 1.0
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 0.7064193487167358
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 0.5868985652923584
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 0.32069408893585205
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 41,
+          "score": 0.2843781113624573
+        }
+      ],
+      "answer": "$200,583 million",
+      "cited_pages": [
+        1
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 21.7781982421875
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 17.63819122314453
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 17.485193252563477
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 55,
+          "score": 15.321538925170898
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 60,
+          "score": 13.077644348144531
+        }
+      ],
+      "answer": "$200,583 million",
+      "cited_pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "q3",
+    "query": "What was Apple's total current assets as of September 30, 2023?",
+    "type": "table",
+    "gold_doc": "apple_10k",
+    "gold_page": 2,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 0.9926177263259888
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 0.8426730632781982
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 0.8156360387802124
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 41,
+          "score": 0.36334675550460815
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 0.3547794818878174
+        }
+      ],
+      "answer": "Apple's total current assets as of September 30, 2023 were $143,566 million.",
+      "cited_pages": [
+        2
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 21.237377166748047
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 19.31759262084961
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 17.4459285736084
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 55,
+          "score": 12.136119842529297
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 54,
+          "score": 11.732601165771484
+        }
+      ],
+      "answer": "Apple's total current assets as of September 30, 2023 were $143,566 million.",
+      "cited_pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "q4",
+    "query": "What was Apple's cash generated by operating activities for the twelve months ended September 30, 2023?",
+    "type": "table",
+    "gold_doc": "apple_10k",
+    "gold_page": 3,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 1.0
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 0.8162769079208374
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 0.5704435706138611
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 45,
+          "score": 0.2835029363632202
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 41,
+          "score": 0.27871227264404297
+        }
+      ],
+      "answer": "110,543",
+      "cited_pages": [
+        3
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 3,
+          "score": 21.452360153198242
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 1,
+          "score": 20.92418670654297
+        },
+        {
+          "doc_id": "apple_10k.pdf",
+          "page_number": 2,
+          "score": 17.999797821044922
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 55,
+          "score": 13.934690475463867
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 41,
+          "score": 13.261625289916992
+        }
+      ],
+      "answer": "110,543 million",
+      "cited_pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "q5",
+    "query": "According to Table 1.1, how many greenfield projects were announced in developing economies in 2023?",
+    "type": "table",
+    "gold_doc": "un_report",
+    "gold_page": 22,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 0.9889811277389526
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 0.9538916945457458
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 49,
+          "score": 0.9469808340072632
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 48,
+          "score": 0.9248125553131104
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 43,
+          "score": 0.9061861038208008
+        }
+      ],
+      "answer": "unsupported",
+      "cited_pages": []
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 26.283885955810547
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 49,
+          "score": 25.731107711791992
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 25.64984130859375
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 22,
+          "score": 25.064393997192383
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 24.92685317993164
+        }
+      ],
+      "answer": "8 007",
+      "cited_pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "q6",
+    "query": "According to Table 1.3, what was the growth rate in the number of announced greenfield projects in South-East Asia from 2022 to 2023?",
+    "type": "table",
+    "gold_doc": "un_report",
+    "gold_page": 25,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 0.9455525279045105
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 0.9372352361679077
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 0.8868703246116638
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 32,
+          "score": 0.8641425371170044
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 0.8179640769958496
+        }
+      ],
+      "answer": "42%",
+      "cited_pages": [
+        25
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 37.2580680847168
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 35.079925537109375
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 34.091094970703125
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 31,
+          "score": 32.453495025634766
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 31.994644165039062
+        }
+      ],
+      "answer": "42%",
+      "cited_pages": [
+        25
+      ]
+    }
+  },
+  {
+    "id": "q7",
+    "query": "According to Table 1.4, what was the 2023 value of announced greenfield projects in the automotive industry?",
+    "type": "table",
+    "gold_doc": "un_report",
+    "gold_page": 41,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 0.9951433539390564
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 49,
+          "score": 0.9162652492523193
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 43,
+          "score": 0.9099541902542114
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 44,
+          "score": 0.9002547264099121
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 0.8739857077598572
+        }
+      ],
+      "answer": "91 billion dollars",
+      "cited_pages": [
+        40
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 25.508712768554688
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 43,
+          "score": 25.201894760131836
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 44,
+          "score": 24.6490535736084
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 42,
+          "score": 22.417232513427734
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 21.938182830810547
+        }
+      ],
+      "answer": "$91 billion",
+      "cited_pages": [
+        40
+      ]
+    }
+  },
+  {
+    "id": "q8",
+    "query": "According to Table 1.11, how many investment projects in water, sanitation and hygiene (WASH) were recorded in developing countries in 2023?",
+    "type": "table",
+    "gold_doc": "un_report",
+    "gold_page": 48,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 47,
+          "score": 0.930390477180481
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 49,
+          "score": 0.9022175073623657
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 51,
+          "score": 0.8528827428817749
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 48,
+          "score": 0.852231502532959
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 67,
+          "score": 0.6657460927963257
+        }
+      ],
+      "answer": "30",
+      "cited_pages": [
+        47
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 51,
+          "score": 31.172882080078125
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 49,
+          "score": 27.9903621673584
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 47,
+          "score": 27.8581600189209
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 92,
+          "score": 27.82052230834961
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 48,
+          "score": 26.990013122558594
+        }
+      ],
+      "answer": "30",
+      "cited_pages": [
+        47
+      ]
+    }
+  },
+  {
+    "id": "q9",
+    "query": "According to Table II.1, how many investment projects were screened in Spain in 2023?",
+    "type": "table",
+    "gold_doc": "un_report",
+    "gold_page": 77,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 76,
+          "score": 0.9578262567520142
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 75,
+          "score": 0.8816490173339844
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 43,
+          "score": 0.8447502851486206
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 0.8156596422195435
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 11,
+          "score": 0.7841991782188416
+        }
+      ],
+      "answer": "According to Table II.1, 108 investment projects were screened in Spain in 2023.",
+      "cited_pages": [
+        76
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 76,
+          "score": 24.72003936767578
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 27,
+          "score": 19.917903900146484
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 92,
+          "score": 18.21994400024414
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 38,
+          "score": 18.05210304260254
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 46,
+          "score": 17.241605758666992
+        }
+      ],
+      "answer": "108",
+      "cited_pages": [
+        76
+      ]
+    }
+  },
+  {
+    "id": "q10",
+    "query": "What was the FDI inflow value shown in Figure 1.2 for Latin America and the Caribbean in 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 24,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 0.9959086179733276
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 33,
+          "score": 0.9415900707244873
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 14,
+          "score": 0.9303317070007324
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 13,
+          "score": 0.8687398433685303
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 0.8634475469589233
+        }
+      ],
+      "answer": "196 billion dollars",
+      "cited_pages": [
+        24
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 27.550588607788086
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 32,
+          "score": 26.122556686401367
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 33,
+          "score": 24.962732315063477
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 14,
+          "score": 24.450326919555664
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 13,
+          "score": 24.37470054626465
+        }
+      ],
+      "answer": "193 billion",
+      "cited_pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "q11",
+    "query": "According to Figure 1.3, what was the developing economies' percentage share of greenfield project announcements in 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 26,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 0.9278379082679749
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 30,
+          "score": 0.9079948663711548
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 34,
+          "score": 0.8953115940093994
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 0.8624652624130249
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 0.8455570340156555
+        }
+      ],
+      "answer": "Developing countries accounted for 43 per cent of greenfield project announcements.",
+      "cited_pages": [
+        26
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 26.87029266357422
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 26.28527069091797
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 24.54418182373047
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 34,
+          "score": 24.263463973999023
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 22,
+          "score": 23.737770080566406
+        }
+      ],
+      "answer": "According to Figure I.3, the developing economies' share of greenfield project announcements in 2023 was 43 per cent.",
+      "cited_pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "q12",
+    "query": "According to Figure 1.4, how many greenfield project announcements did the United States receive as a top-five recipient?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 27,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 0.9220094680786133
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 0.8493676781654358
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 30,
+          "score": 0.8444724082946777
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 43,
+          "score": 0.8205217719078064
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 0.7967898845672607
+        }
+      ],
+      "answer": "unsupported",
+      "cited_pages": []
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 27,
+          "score": 25.832265853881836
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 24.9383602142334
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 21.96529769897461
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 36,
+          "score": 21.059789657592773
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 20.84954261779785
+        }
+      ],
+      "answer": "2 152",
+      "cited_pages": [
+        27
+      ]
+    }
+  },
+  {
+    "id": "q13",
+    "query": "According to Figure 1.6, what was the percentage change in FDI inflows to North Africa in 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 30,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 0.9911085367202759
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 30,
+          "score": 0.9616148471832275
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 0.8707095980644226
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 13,
+          "score": 0.8087351322174072
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 36,
+          "score": 0.8079922199249268
+        }
+      ],
+      "answer": "According to Figure 1.6, FDI inflows to North Africa declined by 13 per cent in 2023.",
+      "cited_pages": [
+        30
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 30,
+          "score": 26.13751792907715
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 25.90831184387207
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 25.498350143432617
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 32,
+          "score": 24.20120620727539
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 13,
+          "score": 23.312095642089844
+        }
+      ],
+      "answer": "FDI inflows to North Africa declined by 12 per cent in 2023.",
+      "cited_pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "q14",
+    "query": "According to Figure 1.12, what were the FDI outflows from Japan in 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 38,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 0.9407683610916138
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 0.8157954216003418
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 36,
+          "score": 0.7400019764900208
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 38,
+          "score": 0.7387579679489136
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 0.7381684184074402
+        }
+      ],
+      "answer": "184",
+      "cited_pages": [
+        38
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 38,
+          "score": 24.280818939208984
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 23.260772705078125
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 22.188251495361328
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 23,
+          "score": 21.727012634277344
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 21.708892822265625
+        }
+      ],
+      "answer": "184 billion dollars",
+      "cited_pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "q15",
+    "query": "According to Figure II.1, how many total national investment policy measures were adopted worldwide in 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 65,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 65,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 67,
+          "score": 0.8897913098335266
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 74,
+          "score": 0.8331505656242371
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 68,
+          "score": 0.8127335906028748
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 66,
+          "score": 0.8000460863113403
+        }
+      ],
+      "answer": "137",
+      "cited_pages": [
+        65
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 65,
+          "score": 27.36623191833496
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 72,
+          "score": 22.87921905517578
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 74,
+          "score": 22.2449893951416
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 66,
+          "score": 22.19414520263672
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 64,
+          "score": 22.114124298095703
+        }
+      ],
+      "answer": "According to Figure II.1, a total of 137 national investment policy measures were adopted worldwide in 2023.",
+      "cited_pages": [
+        65
+      ]
+    }
+  },
+  {
+    "id": "q16",
+    "query": "According to Figure II.11, what was the cumulative number of countries with security-related investment screening in 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 75,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 75,
+          "score": 0.9657618999481201
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 74,
+          "score": 0.8249011039733887
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 0.8214248418807983
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 0.7816470265388489
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 65,
+          "score": 0.7785282135009766
+        }
+      ],
+      "answer": "41",
+      "cited_pages": [
+        75
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 75,
+          "score": 28.868619918823242
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 74,
+          "score": 25.68718910217285
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 77,
+          "score": 24.920520782470703
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 81,
+          "score": 23.849864959716797
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 76,
+          "score": 23.244735717773438
+        }
+      ],
+      "answer": "41",
+      "cited_pages": [
+        75
+      ]
+    }
+  },
+  {
+    "id": "q17",
+    "query": "According to Figure II.16, how many international investment agreements (IIAs) were in force at the end of 2023?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 83,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 84,
+          "score": 0.768651008605957
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 88,
+          "score": 0.7146255970001221
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 85,
+          "score": 0.6733754277229309
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 87,
+          "score": 0.6696901321411133
+        }
+      ],
+      "answer": "According to Figure II.16, there were 2,608 IIAs in force at the end of 2023.",
+      "cited_pages": [
+        83
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 28.759199142456055
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 84,
+          "score": 27.05375099182129
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 86,
+          "score": 25.855615615844727
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 85,
+          "score": 24.801021575927734
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 87,
+          "score": 24.510772705078125
+        }
+      ],
+      "answer": "According to Figure II.16 on page 83, the number of IIAs in force was 2,608.",
+      "cited_pages": [
+        83
+      ]
+    }
+  },
+  {
+    "id": "q18",
+    "query": "According to Figure II.24, what percentage of concluded ISDS cases between 1987 and 2023 were decided in favour of the State?",
+    "type": "chart",
+    "gold_doc": "un_report",
+    "gold_page": 93,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 93,
+          "score": 0.9199426174163818
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 92,
+          "score": 0.8485416173934937
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 91,
+          "score": 0.8264929056167603
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 0.5983883142471313
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 88,
+          "score": 0.5825789570808411
+        }
+      ],
+      "answer": "According to Figure II.24, 38 per cent of concluded ISDS cases between 1987 and 2023 were decided in favour of the State.",
+      "cited_pages": [
+        93
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 93,
+          "score": 31.814815521240234
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 91,
+          "score": 30.121187210083008
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 92,
+          "score": 28.42803192138672
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 64,
+          "score": 23.117229461669922
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 22.978546142578125
+        }
+      ],
+      "answer": "According to Figure II.24, 38 per cent of concluded ISDS cases between 1987 and 2023 were decided in favour of the State.",
+      "cited_pages": [
+        93
+      ]
+    }
+  },
+  {
+    "id": "q19",
+    "query": "How much international public and private finance per year is estimated to be required to close the SDG and climate financing gap according to the Preface?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 5,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 5,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 16,
+          "score": 0.7018324136734009
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 6,
+          "score": 0.6995967626571655
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 100,
+          "score": 0.6832295656204224
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 47,
+          "score": 0.6810076236724854
+        }
+      ],
+      "answer": "Closing the SDG and climate financing gap will require an estimated $500 billion of international public finance and $500 billion of international private finance per year.",
+      "cited_pages": [
+        5
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 5,
+          "score": 28.343929290771484
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 47,
+          "score": 23.133934020996094
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 6,
+          "score": 21.730905532836914
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 35,
+          "score": 20.362977981567383
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 99,
+          "score": 19.360280990600586
+        }
+      ],
+      "answer": "Closing the SDG and climate financing gap will require an estimated $500 billion of international public finance and $500 billion of international private finance per year.",
+      "cited_pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "q20",
+    "query": "What was the largest greenfield announcement for any country in 2023, and what was its expected investment value?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 31,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 31,
+          "score": 0.9008952379226685
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 36,
+          "score": 0.8287128210067749
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 13,
+          "score": 0.7908775806427002
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 37,
+          "score": 0.7867144346237183
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 0.7502278685569763
+        }
+      ],
+      "answer": "The largest greenfield announcement for any country in 2023 was a green hydrogen project in Mauritania, expected to generate $34 billion in investment.",
+      "cited_pages": [
+        31
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 31,
+          "score": 22.76260757446289
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 21.529420852661133
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 21.43434715270996
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 34,
+          "score": 21.34130859375
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 33,
+          "score": 21.278104782104492
+        }
+      ],
+      "answer": "The largest greenfield announcement for any country in 2023 was a green hydrogen project in Mauritania, expected to generate $34 billion in investment.",
+      "cited_pages": [
+        31
+      ]
+    }
+  },
+  {
+    "id": "q21",
+    "query": "Which five countries were the top recipients of FDI inflows among the 45 least developed countries (LDCs) in 2023?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 34,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 34,
+          "score": 0.9680954217910767
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 36,
+          "score": 0.9267442226409912
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 26,
+          "score": 0.8895604610443115
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 27,
+          "score": 0.8771599531173706
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 0.8417538404464722
+        }
+      ],
+      "answer": "The top five recipients of FDI inflows among the 45 least developed countries in 2023 were Cambodia, Ethiopia, Bangladesh, Uganda, and Senegal (in that order).",
+      "cited_pages": [
+        34
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 34,
+          "score": 27.985614776611328
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 36,
+          "score": 26.81603240966797
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 33,
+          "score": 26.723121643066406
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 24,
+          "score": 26.280378341674805
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 25,
+          "score": 25.669944763183594
+        }
+      ],
+      "answer": "The top five recipients of FDI inflows among the 45 least developed countries (LDCs) in 2023 were Cambodia, Ethiopia, Bangladesh, Uganda, and Senegal.",
+      "cited_pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "q22",
+    "query": "By how much did Hon Hai Precision Industry reduce its greenfield projects in China since 2019?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 60,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 60,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 0.4735089838504791
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 0.46547049283981323
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 58,
+          "score": 0.4618496894836426
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 55,
+          "score": 0.4568173885345459
+        }
+      ],
+      "answer": "Hon Hai Precision Industry reduced its greenfield projects in China from 23 to 6.",
+      "cited_pages": [
+        60
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 60,
+          "score": 22.091197967529297
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 39,
+          "score": 20.520137786865234
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 55,
+          "score": 20.33866310119629
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 40,
+          "score": 20.150602340698242
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 57,
+          "score": 20.149473190307617
+        }
+      ],
+      "answer": "Hon Hai reduced its greenfield projects in China from 23 to 6.",
+      "cited_pages": [
+        60
+      ]
+    }
+  },
+  {
+    "id": "q23",
+    "query": "Which four countries implemented new FDI screening regimes in 2023?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 75,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 75,
+          "score": 0.9919040203094482
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 77,
+          "score": 0.8824011087417603
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 0.7505315542221069
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 73,
+          "score": 0.6640896797180176
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 74,
+          "score": 0.6613757014274597
+        }
+      ],
+      "answer": "Belgium, Estonia, Luxembourg and Sweden implemented new FDI screening regimes in 2023.",
+      "cited_pages": [
+        75
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 77,
+          "score": 18.18570327758789
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 64,
+          "score": 17.72213363647461
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 75,
+          "score": 17.643346786499023
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 16.80418586730957
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 74,
+          "score": 16.670482635498047
+        }
+      ],
+      "answer": "Belgium, Estonia, Luxembourg, and Sweden implemented new FDI screening regimes in 2023.",
+      "cited_pages": [
+        75
+      ]
+    }
+  },
+  {
+    "id": "q24",
+    "query": "What is the minimum annual revenue threshold for multinational enterprises targeted by the OECD Pillar II global minimum tax rules?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 78,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 78,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 21,
+          "score": 0.599419355392456
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 66,
+          "score": 0.5111818313598633
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 0.5026817321777344
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 13,
+          "score": 0.5020132064819336
+        }
+      ],
+      "answer": "The OECD Pillar II global minimum tax rules target multinationals with annual revenues above \u20ac750 million.",
+      "cited_pages": [
+        78
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 78,
+          "score": 19.712055206298828
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 68,
+          "score": 16.019737243652344
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 22,
+          "score": 15.624797821044922
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 28,
+          "score": 15.256793975830078
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 54,
+          "score": 15.15865421295166
+        }
+      ],
+      "answer": "The reform targets multinationals with annual revenues above \u20ac750 million.",
+      "cited_pages": [
+        78
+      ]
+    }
+  },
+  {
+    "id": "q25",
+    "query": "Which three countries maintain total bans on outward foreign direct investment (OFDI)?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 81,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 81,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 53,
+          "score": 0.8540463447570801
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 78,
+          "score": 0.8482726216316223
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 0.7930956482887268
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 79,
+          "score": 0.7812185287475586
+        }
+      ],
+      "answer": "Total bans on OFDI are in place in only three countries: Ethiopia, Nepal and the Syrian Arab Republic.",
+      "cited_pages": [
+        81
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 81,
+          "score": 19.46917152404785
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 78,
+          "score": 18.266626358032227
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 66,
+          "score": 16.310426712036133
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 64,
+          "score": 16.23600959777832
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 77,
+          "score": 16.230722427368164
+        }
+      ],
+      "answer": "Ethiopia, Nepal and the Syrian Arab Republic",
+      "cited_pages": [
+        81
+      ]
+    }
+  },
+  {
+    "id": "q26",
+    "query": "Under sunset clauses in terminated international investment agreements, for how many years afterward may existing investments still be protected and granted access to ISDS?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 84,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 84,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 0.7458177804946899
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 85,
+          "score": 0.715619683265686
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 86,
+          "score": 0.7022013664245605
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 91,
+          "score": 0.6657020449638367
+        }
+      ],
+      "answer": "Under sunset clauses, IIAs may continue to protect investments in existence at the time of termination or withdrawal and grant investors access to investor-State dispute settlement (ISDS) for up to 20 years afterward.",
+      "cited_pages": [
+        84
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 86,
+          "score": 24.103065490722656
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 84,
+          "score": 23.90298843383789
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 83,
+          "score": 22.811534881591797
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 21.41285514831543
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 87,
+          "score": 21.30293846130371
+        }
+      ],
+      "answer": "Under sunset clauses, IIAs may continue to protect investments in existence at the time of termination or withdrawal and grant investors access to investor-State dispute settlement (ISDS) for up to 20 years afterward.",
+      "cited_pages": [
+        84
+      ]
+    }
+  },
+  {
+    "id": "q27",
+    "query": "Which country was the most frequent respondent to new treaty-based ISDS cases initiated in 2023, and how many cases did it face?",
+    "type": "prose",
+    "gold_doc": "un_report",
+    "gold_page": 92,
+    "ocr": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 92,
+          "score": 1.0
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 91,
+          "score": 0.9395204782485962
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 93,
+          "score": 0.754623532295227
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 87,
+          "score": 0.557431161403656
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 0.5507618188858032
+        }
+      ],
+      "answer": "Mexico was the most frequent respondent, with 10 new known cases.",
+      "cited_pages": [
+        92
+      ]
+    },
+    "visual": {
+      "retrieved": [
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 91,
+          "score": 29.060792922973633
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 92,
+          "score": 25.86550521850586
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 93,
+          "score": 25.437658309936523
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 15,
+          "score": 22.186126708984375
+        },
+        {
+          "doc_id": "un_report.pdf",
+          "page_number": 64,
+          "score": 22.066818237304688
+        }
+      ],
+      "answer": "Mexico was the most frequent respondent, with 10 new known cases.",
+      "cited_pages": [
+        92
+      ]
+    }
+  }
+]

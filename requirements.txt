@@ -1,0 +1,10 @@
+pymupdf
+pytesseract
+pillow
+rank_bm25
+sentence-transformers
+faiss-cpu
+numpy
+pytest
+python-dotenv
+google-genai
