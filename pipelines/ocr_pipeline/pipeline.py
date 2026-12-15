@@ -19,6 +19,10 @@ def _tokenize(text: str) -> List[str]:
     return text.lower().split()
 
 
+def _norm_doc_id(doc_id: str) -> str:
+    return doc_id[:-4] if doc_id.lower().endswith(".pdf") else doc_id
+
+
 class OCRPipeline:
     """Page-level OCR + BM25 + FAISS dense retrieval pipeline."""
 
@@ -100,9 +104,31 @@ class OCRPipeline:
         self.faiss_index.add(embeddings)
 
     def retrieve(
-        self, query: str, k: int = 5, method: str = "dense"
+        self,
+        query: str,
+        k: int = 5,
+        method: str = "dense",
+        doc_id: Optional[str] = None,
     ) -> List[Dict[str, Any]]:
-        """Retrieve top-k pages using 'bm25', 'dense', or 'hybrid'."""
+        """Retrieve top-k pages using 'bm25', 'dense', or 'hybrid', optionally scoped to doc_id."""
+        if doc_id is not None:
+            per_doc_chunks = Path("data/processed") / _norm_doc_id(doc_id) / "ocr_chunks.json"
+            if per_doc_chunks.exists():
+                import json
+                sub = OCRPipeline(model_name=self.model_name, dpi=self.dpi)
+                sub.index_chunks(json.loads(per_doc_chunks.read_text(encoding="utf-8")))
+                return sub.retrieve(query=query, k=k, method=method, doc_id=None)
+
+            if self.chunks:
+                target = _norm_doc_id(doc_id)
+                filtered = [c for c in self.chunks if _norm_doc_id(str(c["doc_id"])) == target]
+                if not filtered:
+                    raise ValueError(f"No indexed chunks found for doc_id={doc_id!r}")
+                sub = OCRPipeline(model_name=self.model_name, dpi=self.dpi)
+                sub._embedder = self._embedder
+                sub.index_chunks(filtered)
+                return sub.retrieve(query=query, k=k, method=method, doc_id=None)
+
         if self.bm25 is None or self.faiss_index is None or not self.chunks:
             raise RuntimeError("Index is not built. Call build_index() or index_chunks() first.")
 
@@ -176,13 +202,22 @@ def retrieve(
     k: int = 5,
     method: str = "dense",
     pipeline: Optional[OCRPipeline] = None,
+    doc_id: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
     """Module-level retrieve() helper."""
     global _DEFAULT_PIPELINE
     if pipeline is not None:
-        return pipeline.retrieve(query=query, k=k, method=method)
+        return pipeline.retrieve(query=query, k=k, method=method, doc_id=doc_id)
+
+    if doc_id is not None:
+        per_doc_chunks = Path("data/processed") / _norm_doc_id(doc_id) / "ocr_chunks.json"
+        if per_doc_chunks.exists():
+            import json
+            sub = OCRPipeline()
+            sub.index_chunks(json.loads(per_doc_chunks.read_text(encoding="utf-8")))
+            return sub.retrieve(query=query, k=k, method=method)
 
     if _DEFAULT_PIPELINE is None:
         _DEFAULT_PIPELINE = OCRPipeline()
         _DEFAULT_PIPELINE.build_index()
-    return _DEFAULT_PIPELINE.retrieve(query=query, k=k, method=method)
+    return _DEFAULT_PIPELINE.retrieve(query=query, k=k, method=method, doc_id=doc_id)

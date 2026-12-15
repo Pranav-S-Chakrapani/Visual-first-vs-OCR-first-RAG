@@ -1,17 +1,22 @@
 import json
 import os
+import shutil
+import uuid
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from google import genai
 from google.genai import types
 from pydantic import BaseModel
 
 from eval.compute_metrics import _compute_group_metrics
+from eval.run_compare import compare_query
 from generation.answer import answer
+from pipelines.ingest import ingest_pdf, slugify_doc_id
 from pipelines.ocr_pipeline import OCRPipeline
 from pipelines.visual_pipeline.retrieve import VisualPipeline
 
@@ -61,9 +66,82 @@ class ChatRequest(BaseModel):
     k: int = 3
 
 
+class CompareRequest(BaseModel):
+    query: str
+    doc_ids: List[str]
+    pipeline: str = "both"
+    k: int = 3
+
+
+@app.get("/api/docs")
+def list_docs() -> List[str]:
+    docs = ["apple_10k", "un_report"]
+    pdfs_dir = Path("data/pdfs")
+    if pdfs_dir.exists():
+        for p in sorted(pdfs_dir.glob("*.pdf")):
+            stem = p.stem
+            if stem not in docs and (Path("data/processed") / stem).exists():
+                docs.append(stem)
+    return docs
+
+
+@app.post("/api/compare")
+def compare(req: CompareRequest) -> List[Dict[str, Any]]:
+    if not req.query.strip():
+        raise HTTPException(status_code=400, detail="Query cannot be empty")
+    if not req.doc_ids:
+        raise HTTPException(status_code=400, detail="Select at least one doc_id")
+    return compare_query(
+        query=req.query.strip(),
+        doc_ids=req.doc_ids,
+        pipeline=req.pipeline,
+        k=req.k,
+    )
+
+
 @app.get("/api/health")
 def health() -> Dict[str, str]:
     return {"status": "ok", "project": "Visual-First vs OCR-First RAG"}
+
+
+@app.post("/api/upload")
+async def upload_pdf(file: UploadFile = File(...)) -> Any:
+    if not file.filename or not file.filename.lower().endswith(".pdf"):
+        return JSONResponse(status_code=400, content={"error": "File is not a valid PDF"})
+
+    content = await file.read()
+    if not content.startswith(b"%PDF-"):
+        return JSONResponse(status_code=400, content={"error": "File is not a valid PDF"})
+
+    max_mb = int(os.getenv("MAX_UPLOAD_MB", "25"))
+    if len(content) > max_mb * 1024 * 1024:
+        return JSONResponse(
+            status_code=413,
+            content={"error": f"File exceeds maximum size of {max_mb}MB"},
+        )
+
+    base_id = slugify_doc_id(file.filename)
+    pdfs_dir = Path("data/pdfs")
+    pdfs_dir.mkdir(parents=True, exist_ok=True)
+
+    doc_id = base_id
+    while (pdfs_dir / f"{doc_id}.pdf").exists():
+        doc_id = f"{base_id}_{uuid.uuid4().hex[:6]}"
+
+    pdf_path = pdfs_dir / f"{doc_id}.pdf"
+    processed_dir = Path("data/processed") / doc_id
+    pdf_path.write_bytes(content)
+
+    try:
+        info = ingest_pdf(pdf_path, doc_id=doc_id)
+    except Exception as exc:
+        if pdf_path.exists():
+            pdf_path.unlink()
+        if processed_dir.exists():
+            shutil.rmtree(processed_dir, ignore_errors=True)
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+
+    return {"status": "indexed", **info}
 
 
 @app.get("/api/questions")

@@ -92,27 +92,54 @@ class VisualPipeline:
                 f"available in this environment: {exc}"
             ) from exc
 
-    def retrieve(self, query: str, k: int = 5) -> List[Dict[str, Any]]:
-        """Retrieve top-k pages using ColPali MaxSim scoring."""
+    def retrieve(
+        self, query: str, k: int = 5, doc_id: Optional[str] = None
+    ) -> List[Dict[str, Any]]:
+        """Retrieve top-k pages using ColPali MaxSim scoring, optionally scoped to doc_id."""
+        if doc_id is not None:
+            norm_target = doc_id[:-4] if doc_id.lower().endswith(".pdf") else doc_id
+            per_doc_dir = Path("data/processed") / norm_target / "colpali_embeddings"
+            if (per_doc_dir / "manifest.json").exists():
+                sub = VisualPipeline(
+                    embeddings_dir=per_doc_dir,
+                    model_name=self.model_name,
+                    query_embeddings_path=None,
+                )
+                sub.precomputed_queries = self.precomputed_queries
+                sub._model = self._model
+                sub._processor = self._processor
+                return sub.retrieve(query=query, k=k, doc_id=None)
+
+            matching_indices = [
+                i
+                for i, entry in enumerate(self.manifest)
+                if (str(entry["doc_id"])[:-4] if str(entry["doc_id"]).lower().endswith(".pdf") else str(entry["doc_id"])) == norm_target
+            ]
+            if not matching_indices:
+                raise ValueError(f"No visual embeddings found for doc_id={doc_id!r}")
+        else:
+            matching_indices = list(range(len(self.manifest)))
+
         q_emb = self.encode_query(query)
         scores = np.array(
-            [maxsim_score(q_emb, d_emb) for d_emb in self.doc_embeddings],
+            [maxsim_score(q_emb, self.doc_embeddings[i]) for i in matching_indices],
             dtype=np.float32,
         )
-        top_k = min(k, len(self.manifest))
-        top_indices = np.argsort(-scores)[:top_k]
+        top_k = min(k, len(matching_indices))
+        top_pos = np.argsort(-scores)[:top_k]
 
         results: List[Dict[str, Any]] = []
-        for idx in top_indices:
-            entry = self.manifest[int(idx)]
-            doc_id = str(entry["doc_id"])
-            if not doc_id.lower().endswith(".pdf"):
-                doc_id = f"{doc_id}.pdf"
+        for pos in top_pos:
+            idx = matching_indices[int(pos)]
+            entry = self.manifest[idx]
+            entry_doc_id = str(entry["doc_id"])
+            if not entry_doc_id.lower().endswith(".pdf"):
+                entry_doc_id = f"{entry_doc_id}.pdf"
             results.append(
                 {
-                    "doc_id": doc_id,
+                    "doc_id": entry_doc_id,
                     "page_number": int(entry["page_number"]),
-                    "score": float(scores[int(idx)]),
+                    "score": float(scores[int(pos)]),
                 }
             )
         return results
@@ -125,12 +152,20 @@ def retrieve(
     query: str,
     k: int = 5,
     pipeline: Optional[VisualPipeline] = None,
+    doc_id: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
     """Module-level retrieve() helper matching OCR pipeline's return shape."""
     global _DEFAULT_VISUAL_PIPELINE
     if pipeline is not None:
-        return pipeline.retrieve(query=query, k=k)
+        return pipeline.retrieve(query=query, k=k, doc_id=doc_id)
+
+    if doc_id is not None:
+        norm_target = doc_id[:-4] if doc_id.lower().endswith(".pdf") else doc_id
+        per_doc_dir = Path("data/processed") / norm_target / "colpali_embeddings"
+        if (per_doc_dir / "manifest.json").exists():
+            sub = VisualPipeline(embeddings_dir=per_doc_dir, query_embeddings_path=None)
+            return sub.retrieve(query=query, k=k)
 
     if _DEFAULT_VISUAL_PIPELINE is None:
         _DEFAULT_VISUAL_PIPELINE = VisualPipeline()
-    return _DEFAULT_VISUAL_PIPELINE.retrieve(query=query, k=k)
+    return _DEFAULT_VISUAL_PIPELINE.retrieve(query=query, k=k, doc_id=doc_id)
